@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Bug WA</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#050816;
+      color:white;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:15px;
+    }
+
+    .phone{
+      width:100%;
+      max-width:390px;
+      min-height:780px;
+      background:#090d1f;
+      border-radius:25px;
+      overflow:hidden;
+      border:2px solid #111b45;
+      box-shadow:0 0 25px #001eff55;
+      position:relative;
+    }
+
+    .topbar{
+      padding:18px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      border-bottom:1px solid #16204d;
+    }
+
+    .logo{
+      font-size:24px;
+      color:#42a5ff;
+      font-weight:bold;
+    }
+
+    .menu-icon{
+      font-size:22px;
+      color:white;
+    }
+
+    .profile{
+      text-align:center;
+      padding:25px 20px;
+    }
+
+    .circle{
+      width:95px;
+      height:95px;
+      border-radius:50%;
+      margin:auto;
+      border:4px solid #1da1ff;
+      box-shadow:0 0 20px #1da1ff;
+    }
+
+    .username{
+      margin-top:15px;
+      font-size:20px;
+      color:#55b7ff;
+      font-weight:bold;
+    }
+
+    .status-box{
+      margin-top:10px;
+      display:inline-block;
+      padding:8px 18px;
+      border-radius:12px;
+      background:#0d183d;
+      border:1px solid #2868ff;
+      color:#6cbcff;
+      font-size:13px;
+    }
+
+    .card{
+      margin:15px;
+      background:#0d1228;
+      border:1px solid #203a8f;
+      border-radius:18px;
+      padding:18px;
+      box-shadow:0 0 15px #001eff22;
+    }
+
+    .bug-title{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#4db8ff;
+      font-size:20px;
+      font-weight:bold;
+      margin-bottom:8px;
+    }
+
+    .bug-title img{
+      width:38px;
+      height:38px;
+    }
+
+    .small{
+      color:#8ea0d8;
+      font-size:12px;
+      margin-bottom:18px;
+    }
+
+    .label{
+      margin-top:12px;
+      margin-bottom:8px;
+      color:#4db8ff;
+      font-size:14px;
+      font-weight:bold;
+    }
+
+    input, select{
+      width:100%;
+      background:#080d1f;
+      border:1px solid #2143b3;
+      border-radius:12px;
+      padding:14px;
+      color:white;
+      outline:none;
+      font-size:14px;
+      margin-bottom:15px;
+    }
+
+    select option{
+      background:#111933;
+    }
+
+    .btn{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:14px;
+      background:linear-gradient(90deg,#0066ff,#00b7ff);
+      color:white;
+      font-weight:bold;
+      font-size:15px;
+      cursor:pointer;
+      box-shadow:0 0 18px #008cff88;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.02);
+    }
+
+    .console{
+      margin-top:18px;
+      background:#050816;
+      border-radius:12px;
+      padding:12px;
+      border:1px solid #16358f;
+      color:#6cff8b;
+      font-size:13px;
+      height:110px;
+      overflow:auto;
+    }
+
+    .navbar{
+      position:absolute;
+      bottom:0;
+      left:0;
+      width:100%;
+      background:#080d1d;
+      border-top:1px solid #1f3a8a;
+      display:flex;
+      justify-content:space-around;
+      padding:14px 0;
+    }
+
+    .nav-item{
+      text-align:center;
+      color:#4f6cb3;
+      font-size:13px;
+    }
+
+    .nav-item.active{
+      color:#42a5ff;
+      text-shadow:0 0 10px #42a5ff;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="phone">
+
+  <div class="topbar">
+    <div class="logo">Dashboard</div>
+    <div class="menu-icon">☰</div>
+  </div>
+
+  <div class="profile">
+    <div class="circle"></div>
+    <div class="Namzz_pemula">Namzz_pemula</div>
+    <div class="status-box">Status : Active</div>
+  </div>
+
+  <div class="card">
+
+    <div class="bug-title">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+      BUG WHATSAPP
+    </div>
+
+    <div class="small">
+      Status : Active | Method : 4 Available
+    </div>
+
+    <div class="label">TARGET NUMBER</div>
+    <input type="text" placeholder="628xxxxxxxxxx">
+
+    <div class="label">SELECT METHOD</div>
+
+    <select>
+      <option>Crash Ui System</option>
+      <option>Delay Invisible</option>
+      <option>Force Close</option>
+      <option>XKill Device</option>
+    </select>
+
+    <button class="btn" onclick="runFake()">EXECUTE NOW</button>
+
+    <div class="console" id="console">
+      [ SYSTEM READY ]
+    </div>
+
+  </div>
+
+  <div class="navbar">
+    <div class="nav-item">Home</div>
+    <div class="nav-item active">WhatsApp</div>
+    <div class="nav-item">Tools</div>
+    <div class="nav-item">Profile</div>
+  </div>
+
+</div>
+
+<script>
+
+function runFake(){
+  const box = document.getElementById('console');
+
+  box.innerHTML += '<br>[ CONNECTING TO SERVER... ]';
+
+  setTimeout(()=>{
+    box.innerHTML += '<br>[ SENDING PAYLOAD... ]';
+  },1000);
+
+  setTimeout(()=>{
+    box.innerHTML += '<br>[ STATUS : SUCCESS ]';
+  },2000);
+
+  box.scrollTop = box.scrollHeight;
+}
+
+</script>
+
+</body>
+</html>
